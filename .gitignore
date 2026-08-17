@@ -1,0 +1,36 @@
+# Vendor: amaran's proprietary Stream Deck plugin (kept locally as protocol reference, not redistributable)
+com.amarancreators.controller.sdPlugin/
+
+# Dependencies
+node_modules/
+
+# Bun
+bun.lockb.orig
+*.bun-build
+
+# Build output
+dist/
+out/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Worktrees
+.worktrees/
+
+# Test coverage
+coverage/
